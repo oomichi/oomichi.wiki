@@ -21,3 +21,11 @@ BQ とは Boston Marathon Qualified の略であり、Boston Marathon 参加資�
 ちなみに「この標準タイムをクリアすれば Boston Marathon に必ず参加できる」というわけではなく、申込ランナーの中からタイムが短い人から順に選ばれていくことになる。
 よって、かならず Boston Marathon を走りたいのであれば、この標準タイムを更に上回るタイムを出していく必要があるが、今回は Boston Marathon を走ることが目標ではなく、BQ することが目標なので標準タイムを破ることに注力した。
 それまでの私のベストは2021年11月の Two Cities Marathon(Fresno, CA) の [3:12:39](https://www.strava.com/activities/6226222599/overview)、自己ベストを3分更新する必要があった。
+
+練習内容
+-------
+今シーズンは今回の Oakland Marathon 含め4回のフルマラソンレースに参加した。
+「意地でも BQ したい」という意気込みだったが、ことごとく失敗してきた。
+- 2021/8/29: [Santa Rosa Marathon(Santa Rosa, CA)](https://www.strava.com/activities/5873448132)
+- 2021/11/7: [Two Cities Marathon(Fresno, CA) 3:12:39](https://www.strava.com/activities/6226222599/overview)
+- 2022/2/6: [Surf City Marathon(LA, CA) 3:21:24](https://www.strava.com/activities/6641907081)
