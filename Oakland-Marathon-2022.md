@@ -29,3 +29,17 @@ BQ とは Boston Marathon Qualified の略であり、Boston Marathon 参加資�
 - 2021/8/29: [Santa Rosa Marathon(Santa Rosa, CA)](https://www.strava.com/activities/5873448132): 3:20:50
 - 2021/11/7: [Two Cities Marathon(Fresno, CA)](https://www.strava.com/activities/6226222599/overview): 3:12:39
 - 2022/2/6: [Surf City Marathon(LA, CA)](https://www.strava.com/activities/6641907081): 3:21:24
+
+全レースで30キロ以降のペースの落ち込みが酷かった。
+後半に膝上・脹脛の痛みなどが発生しており、原因は上下動の大きさによる足へのダメージの蓄積と考え、上下動を減らす練習を行った。
+具体的には Santa Rosa では 11.1cm あった上下動を 8cm まで下げることを目標に、ケイデンスを190spm 近くまで上げれるように練習した。
+結果、サンダルランで4:37/km ペースで 8.8cm, 187spm まで下げれるようになった。
+更に前回の Surf City Marathon から1.5カ月と短期間で参加することと、2週間前に33km の LSD を行うことで距離への対応を行った。
+練習メニューは以下の通り
+- 6km-8km TH走（前後に2km のジョグ）
+- 10km-13km ジョグ
+- 休み
+- 1km*4 Interval（前後に2km のジョグ）
+- 10km-13km ジョグ
+- LSD
+- 休み
