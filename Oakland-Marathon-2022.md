@@ -25,7 +25,7 @@ BQ とは Boston Marathon Qualified の略であり、Boston Marathon 参加資�
 練習内容
 -------
 今シーズンは今回の Oakland Marathon 含め4回のフルマラソンレースに参加した。
-「意地でも BQ したい」という意気込みだったが、ことごとく失敗してきた。
+「意地でも今シーズン中に BQ したい」という意気込みだったが、ことごとく失敗してきた。
 - 2021/8/29: [Santa Rosa Marathon(Santa Rosa, CA)](https://www.strava.com/activities/5873448132): 3:20:50
 - 2021/11/7: [Two Cities Marathon(Fresno, CA)](https://www.strava.com/activities/6226222599/overview): 3:12:39
 - 2022/2/6: [Surf City Marathon(LA, CA)](https://www.strava.com/activities/6641907081): 3:21:24
