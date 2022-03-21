@@ -51,3 +51,5 @@ Asics 公式サイトではサブ3シューズと位置付けられている。
 自己ベストの3時間12分を出したときは Asics HyperSpeed。カーボンプレート無しで反発が少ない分、足へのダメージが少ない感じがした。
 どちらにするか悩ましいが、「カーボン入りのほうがタイムが良かったかも」と後悔したくなかったので、上位の MagicSpeed を使った。
 厚底カーボンシューズは以前 Nike Zoom Fly Flyknit を使ったことがあるが、安定感と足への負担という点で MagicSpeed のほうが履きやすい。
+
+![magic-speed](https://user-images.githubusercontent.com/1287154/159305272-bba0ec87-16e9-43e2-8b34-f4ee1df1bcc1.jpg)
