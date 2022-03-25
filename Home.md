@@ -7,3 +7,6 @@
 ----------
 
 - [Oakland Marathon 2022](https://github.com/oomichi/oomichi/wiki/Oakland-Marathon-2022)
+
+その他
+------
