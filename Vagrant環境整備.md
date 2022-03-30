@@ -11,7 +11,7 @@ Windows で RUFUS を使ってブータブル USB メモリを作ろうとした
 2. Startup Disk Creator をUbuntu 20.04 Desktop で起動
 3. [公式の手順](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#4-iso-and-usb-selection) で Startup Disk Creator を使ってブータブルUSBメモリを作成
 4. NUC の BIOS 上で USB から起動するように変更
-5. 3. で作成したブータブル USB メモリを入れた状態で NUC を起動
+5. 手順 3. で作成したブータブル USB メモリを入れた状態で NUC を起動
 6. 通常通り Ubuntu 20.40 Server を設定、インストール (できれば自動化したい）
 
 
