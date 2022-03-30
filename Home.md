@@ -10,3 +10,5 @@
 
 その他
 ------
+
+- [ウクライナ戦争のコスト](https://github.com/oomichi/oomichi/wiki/%E3%82%A6%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%8A%E6%88%A6%E4%BA%89%E3%81%AE%E3%82%B3%E3%82%B9%E3%83%88)
