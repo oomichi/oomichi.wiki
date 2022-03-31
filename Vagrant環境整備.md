@@ -21,17 +21,17 @@ WIFI設定
 
 1. ネットワークデバイスの確認。下記の例だと wlp58s0 がWIFIネットワークデバイス。
 ```
-ls /sys/class/net/
+$ ls /sys/class/net/
 eno1  lo  wlp58s0
 ```
 2. 既存のネットワークコンフィグファイルの確認
 ```
-ls /etc/netplan/
+$ ls /etc/netplan/
 00-installer-config.yaml
 ```
 3. 既存ネットワークコンフィグファイルにWIFIネットワークデバイスの設定を追加(サーバなので固定IP設定)
 ```
-sudo vi /etc/netplan/00-installer-config.yaml
+$ sudo vi /etc/netplan/00-installer-config.yaml
 
 + network:
 +   version: 2
@@ -50,7 +50,7 @@ sudo vi /etc/netplan/00-installer-config.yaml
 上記のコンフィグファイルからWIFIを有効化。
 ただし、wpasupplicant パッケージがインストールされていない場合、これを実行してもWIFI有効にならない。
 ```
-sudo netplan --debug apply
+$ sudo netplan --debug apply
 ```
 TODO: USBインストールの時点で自動的にwpasupplicantパッケージをインストールする
 
@@ -62,20 +62,20 @@ Kubernetesクラスタデプロイメントツールである Kubespray には V
 
 1. まずは必要なパッケージをインストール
 ```
-sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils vagrant
+$ sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils vagrant
 ```
 2. libvirtd サービスが動作していることを確認
 ```
-sudo systemctl status libvirtd
+$ sudo systemctl status libvirtd
 ```
 3. vagrant コマンドを実行するユーザを libvirt と kvm のグループに追加
 ```
-sudo adduser <username> libvirt
-sudo adduser <username> kvm
+$ sudo adduser <username> libvirt
+$ sudo adduser <username> kvm
 ```
 4. 上記のグループ追加を反映するため、ターミナルからログアウトする
 ```
-exit
+$ exit
 ```
 これを行わないと、vagrant up 時に以下のようなエラーを出力する
 ```
@@ -83,6 +83,6 @@ Failed to connect socket to '/var/run/libvirt/libvirt-sock': Permission denied
 ```
 5. Kubespray で vagrant を実行する
 ```
-cd kubespray
-vagrant up
+$ cd kubespray
+$ vagrant up
 ```
