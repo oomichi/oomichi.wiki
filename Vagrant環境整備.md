@@ -41,7 +41,7 @@ sudo vi /etc/netplan/00-installer-config.yaml
 +         gateway4: 192.168.1.254
 +         nameservers:
 +           addresses: [192.168.1.254]
-+            search: []
++           search: []
 +       access-points:
 +         "SSID_name":
 +           password: "WiFi_password"
