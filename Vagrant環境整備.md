@@ -37,20 +37,25 @@ sudo vi /etc/netplan/00-installer-config.yaml
 +   version: 2
 +   wifis:
 +     wlp58s0:
-+       dhcp4: true
++       addresses: [192.168.1.91/24]
++         gateway4: 192.168.1.254
++         nameservers:
++           addresses: [192.168.1.254]
++            search: []
 +       access-points:
 +         "SSID_name":
 +           password: "WiFi_password"
 ```
 4. WIFIの有効化
 上記のコンフィグファイルからWIFIを有効化。
-ただし、wpa_supplicant パッケージがインストールされていない場合、これを実行してもWIFI有効にならない。
+ただし、wpasupplicant パッケージがインストールされていない場合、これを実行してもWIFI有効にならない。
 ```
 sudo netplan --debug apply
 ```
+TODO: USBインストールの時点で自動的にwpasupplicantパッケージをインストールする
+
 
 VagrantによるKubernetesクラスタ構築
 ----------------------------------
 
 Kubernetesクラスタデプロイメントツールである Kubespray には Vagrantfile が含まれているのでそれを利用する。
-
