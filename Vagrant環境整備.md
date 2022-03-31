@@ -62,7 +62,7 @@ Kubernetesクラスタデプロイメントツールである Kubespray には V
 
 1. まずは必要なパッケージをインストール
 ```
-$ sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils vagrant
+$ sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils python3-venv
 ```
 2. libvirtd サービスが動作していることを確認
 ```
@@ -81,8 +81,14 @@ $ exit
 ```
 Failed to connect socket to '/var/run/libvirt/libvirt-sock': Permission denied
 ```
-5. Kubespray で vagrant を実行する
+5. venv を作成し、Kubespray に必要な pip モジュールをインストールする
 ```
+$ python3 -m venv ~/kubespray-venv
+$ source ~/kubespray-venv/bin/activate
 $ cd kubespray
+$ pip3 install -r tests/requirements.txt
+```
+6. Kubespray で vagrant を実行する
+```
 $ vagrant up
 ```
