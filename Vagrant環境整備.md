@@ -59,3 +59,30 @@ VagrantによるKubernetesクラスタ構築
 ----------------------------------
 
 Kubernetesクラスタデプロイメントツールである Kubespray には Vagrantfile が含まれているのでそれを利用する。
+
+1. まずは必要なパッケージをインストール
+```
+sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils vagrant
+```
+2. libvirtd サービスが動作していることを確認
+```
+sudo systemctl status libvirtd
+```
+3. vagrant コマンドを実行するユーザを libvirt と kvm のグループに追加
+```
+sudo adduser <username> libvirt
+sudo adduser <username> kvm
+```
+4. 上記のグループ追加を反映するため、ターミナルからログアウトする
+```
+exit
+```
+これを行わないと、vagrant up 時に以下のようなエラーを出力する
+```
+Failed to connect socket to '/var/run/libvirt/libvirt-sock': Permission denied
+```
+5. Kubespray で vagrant を実行する
+```
+cd kubespray
+vagrant up
+```
