@@ -12,8 +12,33 @@ Windows で RUFUS を使ってブータブル USB メモリを作ろうとした
 3. [公式の手順](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#4-iso-and-usb-selection) で Startup Disk Creator を使ってブータブルUSBメモリを作成
 4. NUC の BIOS 上で USB から起動するように変更
 5. 手順 3. で作成したブータブル USB メモリを入れた状態で NUC を起動
-6. 通常通り Ubuntu 20.40 Server を設定、インストール (できれば自動化したい）
+6. 通常通り Ubuntu 20.40 Server を設定、インストール (できれば自動化したい）。NVMe SSDなのでインストールがかなり速い。
 
+WIFI設定
+--------
+
+上記の通常インストールだと WIFI 設定ができないので、インストール後に個別設定。
+
+1. ネットワークデバイスの確認。下記の例だと wlp58s0 がWIFIネットワークデバイス。
+```
+ls /sys/class/net/
+eno1  lo  wlp58s0
+```
+2. 既存のネットワークコンフィグファイルの確認
+```
+ls /etc/netplan/
+00-installer-config.yaml
+```
+3. 既存ネットワークコンフィグファイルにWIFIネットワークデバイスの設定を追加
+```
+sudo vi /etc/netplan/00-installer-config.yaml
+```
+4. WIFIの有効化
+上記のコンフィグファイルからWIFIを有効化
+ただし、wpa_supplicant パッケージがインストールされていない場合、これを実行してもWIFI有効にならない。
+```
+sudo netplan --debug apply
+```
 
 VagrantによるKubernetesクラスタ構築
 ----------------------------------
