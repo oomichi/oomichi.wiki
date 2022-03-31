@@ -32,9 +32,18 @@ ls /etc/netplan/
 3. 既存ネットワークコンフィグファイルにWIFIネットワークデバイスの設定を追加
 ```
 sudo vi /etc/netplan/00-installer-config.yaml
+
++ network:
++   version: 2
++   wifis:
++     wlp58s0:
++       dhcp4: true
++       access-points:
++         "SSID_name":
++           password: "WiFi_password"
 ```
 4. WIFIの有効化
-上記のコンフィグファイルからWIFIを有効化
+上記のコンフィグファイルからWIFIを有効化。
 ただし、wpa_supplicant パッケージがインストールされていない場合、これを実行してもWIFI有効にならない。
 ```
 sudo netplan --debug apply
