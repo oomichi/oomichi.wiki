@@ -29,7 +29,7 @@ eno1  lo  wlp58s0
 ls /etc/netplan/
 00-installer-config.yaml
 ```
-3. 既存ネットワークコンフィグファイルにWIFIネットワークデバイスの設定を追加
+3. 既存ネットワークコンフィグファイルにWIFIネットワークデバイスの設定を追加(サーバなので固定IP設定)
 ```
 sudo vi /etc/netplan/00-installer-config.yaml
 
