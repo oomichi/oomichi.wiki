@@ -97,3 +97,12 @@ $ vagrant plugin install vagrant-libvirt
 ```
 $ vagrant up
 ```
+この際、ubuntu18.04 のVMイメージが ~/.vagrant.d/boxes/ 配下に格納される。
+```
+$ ls ~/.vagrant.d/boxes/generic-VAGRANTSLASH-ubuntu1804/3.6.12/libvirt/ -lh
+total 1.4G
+-rw-rw-r-- 1 oomichi oomichi 1.4G Apr  5 21:12 box.img
+-rw-rw-r-- 1 oomichi oomichi  301 Apr  5 21:12 info.json
+-rw-rw-r-- 1 oomichi oomichi   59 Apr  5 21:12 metadata.json
+-rw-rw-r-- 1 oomichi oomichi 2.0K Apr  5 21:12 Vagrantfile
+```
