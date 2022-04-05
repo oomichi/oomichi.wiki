@@ -88,7 +88,12 @@ $ source ~/kubespray-venv/bin/activate
 $ cd kubespray
 $ pip3 install -r tests/requirements.txt
 ```
-6. Kubespray で vagrant を実行する
+6. vagrant-libvirt プラグインをインストールする(~/.vagrant.d/ 配下にプラグインがインストールされる)
+```
+$ sudo apt install libvirt-dev build-essential
+$ vagrant plugin install vagrant-libvirt
+```
+7. Kubespray で vagrant を実行する
 ```
 $ vagrant up
 ```
